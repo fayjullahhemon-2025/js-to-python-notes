@@ -1,14 +1,8 @@
 # Q2
-# Accept gender from user and print a greeting message.
-# Input: M
-# Output: Good Morning Sir
+# Print natural numbers from 1 to n.
+# Input: 5
+# 1 2 3 4 5
 
-gender = input("""
-    Enter your gender:
-    1.Male
-    2.Female
-""")
-if gender=='1': 
-    print("Good Morning Sir")
-else:
-    print("Good Morning Madam")
+number = int(input("Number: "))
+for i in range(1,number+1):
+    print(i)

@@ -1,10 +1,8 @@
 # Q4
-# Accept name and age — check if the user is a valid voter (18+).
-# Input: Shery, 20
-# Output: Hello Shery, you are a valid voter ✅
+# Print the multiplication table of a number.
+# Input: 5
+# 5×1=5, 5×2=10 … 5×10=50
 
-name = input("Enter your name: ")
-age = int(input("Enter your age: "))
-
-if age>=18:
-    print(f"Hello {name}, you are a valid voter ✅")
+input = int(input("Input: "))
+for i in range(1,11,1):
+    print(f"""{input}x{i}={input*i}""")

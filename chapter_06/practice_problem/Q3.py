@@ -1,10 +1,8 @@
 # Q3
-# Accept an integer and check if it is even or odd.
-# Input: 9
-# Output: 9 is Odd
+# Reverse for loop — print n down to 1.
+# Input: 5
+# 5 4 3 2 1
 
-number = int(input("Enter an integer: "))
-if number%2==0:
-    print(f"{number} is even")
-else:
-    print(f"{number} is odd")
+number = int(input("Number: "))
+for i in range(number,0,-1):
+    print(i)
